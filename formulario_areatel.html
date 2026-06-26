@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <title>Ficha de Intervenção Online - AREATEL</title>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 10pt;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9fa;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            padding: 20px;
+        }
+        .header-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        .header-table td {
+            border: none;
+            padding: 0;
+            vertical-align: middle;
+        }
+        .logo-area {
+            font-size: 22pt;
+            font-weight: bold;
+            color: #7ca82b;
+            letter-spacing: 1px;
+        }
+        .logo-sub {
+            font-size: 9pt;
+            color: #555555;
+            font-weight: normal;
+            display: block;
+            margin-top: -4px;
+        }
+        .doc-title-box {
+            background-color: #e2ebc7;
+            border: 1px solid #7ca82b;
+            padding: 8px 12px;
+            text-align: right;
+        }
+        .doc-title {
+            font-size: 12pt;
+            font-weight: bold;
+            color: #000000;
+            margin: 0;
+        }
+        .doc-subtitle {
+            font-size: 11pt;
+            color: #7ca82b;
+            font-weight: bold;
+            margin: 2px 0 0 0;
+        }
+        
+        table.form-section {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        table.form-section td {
+            border: 1px solid #aaaaaa;
+            padding: 6px;
+            vertical-align: middle;
+        }
+        .label {
+            font-weight: normal;
+            font-size: 9pt;
+            color: #444444;
+        }
+        input[type="text"], input[type="email"], input[type="date"], select, textarea {
+            width: 100%;
+            border: 1px solid #cccccc;
+            padding: 4px;
+            font-size: 10pt;
+            border-radius: 2px;
+        }
+        textarea {
+            resize: vertical;
+            height: 80px;
+        }
+        
+        .section-grid {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+        .section-grid th, .section-grid td {
+            border: 1px solid #aaaaaa;
+            padding: 4px;
+            text-align: center;
+            font-size: 9pt;
+        }
+        .section-grid th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+        }
+        .side-label {
+            background-color: #7ca82b;
+            color: white;
+            font-weight: bold;
+            width: 30px;
+            text-align: center;
+            font-size: 10pt;
+        }
+        .side-label-blue {
+            background-color: #5b9bd5;
+            color: white;
+            font-weight: bold;
+            width: 30px;
+            text-align: center;
+            font-size: 10pt;
+        }
+        .side-label-orange {
+            background-color: #ed7d31;
+            color: white;
+            font-weight: bold;
+            width: 30px;
+            text-align: center;
+            font-size: 10pt;
+        }
+        
+        .footer-info {
+            text-align: center;
+            font-size: 8.5pt;
+            color: #666666;
+            border-top: 1px solid #cccccc;
+            padding-top: 10px;
+            margin-top: 20px;
+            line-height: 1.4;
+        }
+        
+        .no-border {
+            border: none !important;
+        }
+        .bg-light {
+            background-color: #fafafa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- CABEÇALHO -->
+    <table class="header-table">
+        <tr>
+            <td>
+                <div class="logo-area">AREATEL</div>
+                <div class="logo-sub">TELECOMUNICAÇÕES</div>
+            </td>
+            <td style="width: 45%;">
+                <div class="doc-title-box">
+                    <div class="doc-title">FICHA DE INTERVENÇÃO Nº <input type="text" style="width: 80px; display: inline-block; font-weight: bold; text-align: center;" value="1850"></div>
+                    <div class="doc-subtitle">Assistência Técnica</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <!-- DADOS DO CLIENTE E EQUIPAMENTO -->
+    <table class="form-section">
+        <tr>
+            <td colspan="3"><span class="label">Cliente:</span><br><input type="text"></td>
+        </tr>
+        <tr>
+            <td style="width: 40%;"><span class="label">Contribuinte:</span><br><input type="text"></td>
+            <td style="width: 40%;"><span class="label">Cliente:</span><br>
+                <label><input type="radio" name="tipo_cliente" value="Sim"> Sim</label> &nbsp;
+                <label><input type="radio" name="tipo_cliente" value="Não"> Não</label>
+            </td>
+            <td style="width: 20%;"><span class="label">Revendedor:</span><br><input type="text"></td>
+        </tr>
+        <tr>
+            <td colspan="3"><span class="label">Morada:</span><br><input type="text"></td>
+        </tr>
+        <tr>
+            <td style="width: 50%;"><span class="label">Localidade:</span><br><input type="text"></td>
+            <td colspan="2"><span class="label">Código Postal:</span><br><input type="text" style="width: 80px; text-align: center;"> - <input type="text" style="width: 60px; text-align: center;"></td>
+        </tr>
+        <tr>
+            <td><span class="label">Telefone:</span><br><input type="text"></td>
+            <td colspan="2"><span class="label">E-mail:</span><br><input type="email"></td>
+        </tr>
+        <tr>
+            <td><span class="label">Equipamento:</span><br><input type="text"></td>
+            <td colspan="2"><span class="label">Modelo:</span><br><input type="text"></td>
+        </tr>
+    </table>
+
+    <!-- DADOS DO TÉCNICO E SERVIÇO -->
+    <table class="form-section">
+        <tr>
+            <td colspan="4"><span class="label">Nome do Técnico:</span><br><input type="text"></td>
+        </tr>
+        <tr>
+            <td style="width: 25%;"><span class="label">Tipo de Serviço:</span><br><input type="text" value="Serviço (s)"></td>
+            <td style="width: 25%;"><span class="label">Instalação / Montagem:</span><br><input type="text"></td>
+            <td style="width: 25%;"><span class="label">Contrato de Manutenção:</span><br>
+                <label><input type="radio" name="manutencao" value="Sim"> Sim</label> &nbsp;
+                <label><input type="radio" name="manutencao" value="Não"> Não</label>
+            </td>
+            <td style="width: 25%;"><span class="label">Garantia:</span><br>
+                <label><input type="radio" name="garantia" value="Sim"> Sim</label> &nbsp;
+                <label><input type="radio" name="garantia" value="Não"> Não</label>
+            </td>
+        </tr>
+    </table>
+
+    <!-- INTERVENÇÃO -->
+    <table class="form-section">
+        <tr>
+            <td><span class="label">Intervenção:</span><br><textarea></textarea></td>
+        </tr>
+    </table>
+
+    <!-- MÃO DE OBRA -->
+    <table class="section-grid">
+        <tr>
+            <td rowspan="3" class="side-label">Mão<br>de<br>Obra</td>
+            <th colspan="3">Data</th>
+            <th colspan="4">Tempo de trabalho</th>
+            <th colspan="4">Tempo de Viagem</th>
+            <th rowspan="2">TOTAL</th>
+        </tr>
+        <tr>
+            <th>AAAA</th>
+            <th>MM</th>
+            <th>DD</th>
+            <th>Início</th>
+            <th>Fim</th>
+            <th>Início</th>
+            <th>Fim</th>
+            <th>Início</th>
+            <th>Fim</th>
+            <th>Início</th>
+            <th>Fim</th>
+        </tr>
+        <tr>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td class="side-label"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+    <!-- DESPESAS DE VIAGEM -->
+    <table class="section-grid">
+        <tr>
+            <td rowspan="6" class="side-label-blue">Despesas<br>de<br>Viagem</td>
+            <th rowspan="2" style="width: 40%;">Descrição</th>
+            <th colspan="3">Data</th>
+            <th rowspan="2">Quantidade</th>
+            <th rowspan="2">Valor</th>
+            <th rowspan="2">TOTAL</th>
+        </tr>
+        <tr>
+            <th>AAAA</th>
+            <th>MM</th>
+            <th>DD</th>
+        </tr>
+        <tr>
+            <td style="text-align: left;">Kilómetros</td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+        </tr>
+        <tr>
+            <td style="text-align: left;">Transportes / Portagem / Estacionamento</td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+        </tr>
+        <tr>
+            <td style="text-align: left;">Hospedagem / Refeição <span style="font-size:7pt; display:block; color:#666;">Documentada (HD) / Não Documentada (HN)</span></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+        </tr>
+        <tr>
+            <td style="text-align: left;">Subs. Deslocação (dias) <span style="font-size:7pt; display:block; color:#666;">Grandes Deslocações (1) / Açores e Madeira (2)</span></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            <td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+        </tr>
+        <tr>
+            <td class="side-label-blue"></td>
+            <td colspan="4" style="text-align: right; font-weight: bold;">Total</td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+    <!-- MATERIAIS -->
+    <table class="section-grid">
+        <tr>
+            <td rowspan="4" class="side-label-orange">Materiais</td>
+            <th style="width: 20%;">GT / Fatura</th>
+            <th style="width: 45%;">Designação</th>
+            <th style="width: 10%;">Quantidade</th>
+            <th style="width: 15%;">Preço Unitário</th>
+            <th style="width: 10%;">TOTAL</th>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+    </table>
+
+    <!-- ASSINATURAS -->
+    <table class="form-section">
+        <tr>
+            <td style="width: 50%; height: 60px; vertical-align: top;">
+                <span class="label">Técnico</span><br><br>
+                <span class="label">Data:</span> <input type="text" style="width: 30px; text-align:center;"> / <input type="text" style="width: 30px; text-align:center;"> / <input type="text" style="width: 50px; text-align:center;">
+            </td>
+            <td style="width: 50%; height: 60px; vertical-align: top;">
+                <span class="label">O Cliente (Confirmamos os tempos mencionados)</span><br><br>
+                <span class="label">Data:</span> <input type="text" style="width: 30px; text-align:center;"> / <input type="text" style="width: 30px; text-align:center;"> / <input type="text" style="width: 50px; text-align:center;">
+            </td>
+        </tr>
+    </table>
+
+    <!-- RODAPÉ -->
+    <div class="footer-info">
+        Rua Lino José de Sousa Ferreira, Loja 154 | 4760-152 V. N. Famalicão<br>
+        geral@areatel.pt | suporte@areatel.pt | Telem. 963 555 880 ~ Telef. 252 313 778
+    </div>
+</div>
+
+</body>
+</html>
